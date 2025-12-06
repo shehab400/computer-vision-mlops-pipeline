@@ -1,0 +1,11 @@
+jupyter
+notebook
+ultralytics==8.3.0
+mlflow==2.16.0
+openvino>=2024.0.0
+openvino-dev>=2024.0.0
+numpy
+opencv-python-headless
+pillow
+matplotlib
+pandas
